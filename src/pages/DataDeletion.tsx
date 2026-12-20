@@ -23,7 +23,7 @@ export default function DataDeletion() {
         </p>
 
         <p className="font-medium">
-          Contact: privacy@braincellinfotech.com
+          Contact: info@braincellinfotech.ai
         </p>
 
         <h2 className="text-xl font-semibold">What happens next?</h2>
