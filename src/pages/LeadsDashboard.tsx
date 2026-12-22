@@ -59,6 +59,7 @@ function LeadsDashboard() {
                   <th className="px-6 py-4">Name</th>
                   <th className="px-6 py-4">Email</th>
                   <th className="px-6 py-4">Phone</th>
+                  <th className="px-6 py-4">Source</th>
                   <th className="px-6 py-4">Date</th>
                 </tr>
               </thead>
@@ -68,6 +69,9 @@ function LeadsDashboard() {
                     <td className="px-6 py-4 font-medium">{lead.name}</td>
                     <td className="px-6 py-4">{lead.email}</td>
                     <td className="px-6 py-4">{lead.phone}</td>
+                    <td className="px-6 py-4">
+                      {lead.source === 'linkedin' ? 'LinkedIn' : 'Meta'}
+                    </td>
                     <td className="px-6 py-4">{lead.createdAt}</td>
                   </tr>
                 ))}

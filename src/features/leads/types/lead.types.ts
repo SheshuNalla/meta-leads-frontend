@@ -3,5 +3,6 @@ export type Lead = {
   name: string
   email: string
   phone: string
+  source: 'meta' | 'linkedin'
   createdAt: string
 }
